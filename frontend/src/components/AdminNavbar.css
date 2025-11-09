@@ -1,0 +1,90 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2rem;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2274a1;
+  text-decoration: none;
+}
+
+.navbar-logo {
+  width: 56px;
+  height: 56px;
+}
+
+/* Desktop links */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navbar-profile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #2274a1;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+
+.navbar-logout {
+  background: transparent;
+  border: 1px solid #d50707;
+  color: #d50707;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.navbar-logout:hover {
+  background-color: #d50707;
+  color: #fff;
+}
+
+/* Hamburger for mobile */
+.navbar-hamburger {
+  display: none;
+  cursor: pointer;
+  color: #2274a1;
+}
+
+/* ✅ Mobile responsive */
+@media (max-width: 768px) {
+  .navbar-hamburger {
+    display: block;
+  }
+
+  /* Hide desktop links completely on mobile */
+  .navbar-links {
+    display: none;
+  }
+}
